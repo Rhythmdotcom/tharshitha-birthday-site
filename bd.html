@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday 🌸</title>
+
+  <!-- Elegant + Pixel fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #f8c8dc, #c8e6c9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .card {
+      background: #fff;
+      padding: 40px;
+      border-radius: 25px;
+      width: 80%;
+      max-width: 500px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      animation: fadeIn 1.5s ease;
+    }
+
+    h1 {
+      color: #5a8f7b;
+      margin-bottom: 15px;
+    }
+
+    .pixel {
+      font-family: 'Press Start 2P', cursive;
+      font-size: 12px;
+      color: #d16ba5;
+      margin-bottom: 25px;
+    }
+
+    p {
+      color: #555;
+      font-size: 18px;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #f3a6c8;
+      color: white;
+      font-size: 14px;
+      cursor: pointer;
+      font-family: 'Press Start 2P', cursive;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Happy Birthday Tharshitha🌸</h1>
+    <div class="pixel">you are pure sunshine</div>
+    <p>
+      I hope today feels soft, warm, and full of little happy moments.
+      LOVE YOU SO MUCH, MWAHHHH
+    </p>
+
+    <button onclick="playMusic()">PLAY MUSIC 🎶</button>
+  </div>
+
+  <!-- Background music -->
+  <audio id="bgMusic" loop>
+    <source src="pocketful-of-sunshine.mp3" type="audio/mpeg">
+  </audio>
+<script>
+  function playMusic() {
+    const music = document.getElementById("bgMusic");
+    music.currentTime = 8; // start at lyrics
+    music.play();
+  }
+</script>
+
+
+</body>
+</html>
